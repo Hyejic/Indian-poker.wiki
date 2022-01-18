@@ -7,3 +7,6 @@
 - Shuffle deck and play 'til deck is run out.
 - No UI design(Only numbers with simple interaction) Only check(No additional bet)
 - Seed: 100, Win: +10, Draw: 0, Lose: -10 Win: Higher number than Other player
+
+### 기능 참고 링크
+[인디언 포커 룰 알아보기](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=una4871&logNo=120204854040 "네이버 블로그로 이동")
